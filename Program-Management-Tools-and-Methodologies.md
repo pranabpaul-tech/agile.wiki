@@ -8,14 +8,25 @@ If time-bound sprints and cycles or stages of development suits you then Scrum i
 
 When we talk about tools, it has no limits and bounds. I have seen people using Excel workbook efficiently and manage the lifecycle of the project as well as team constructs and product release etc. Project Management tools like MS Project and its new avatar Project Online is equally popular. But with the advent of cloud-native solutions and focus on streamlined CI/CD pipeline, DevOps tools that support automation, agile models, Dev, Test and Release management are gaining popularity. Some of the popular tools are Azure DevOps, Jenkins, Jira etc. Program Managers are also using these tools more frequently than typical Project Management tools.
 
-A common myth or misconception about using specific DevOps tools for specific platform. In one such incidents I found a product team of one of our GSI partners is using Azure DevOps (at that time Visual Studio Online) for their .Net development and Jenkins for Java/Open-Source development. I asked them the why not a single product? They told us they felt VS Online will be more fit to .Net development as it’s a MS product and cannot be as effective for Open-Source development and vice versa. It took me few days and few sessions to break this block of mind. Being a Microsoft employee if you ask me my favourite DevOps tool, I’ll say Azure DevOps plus GitHub. But we never stop you if you are using Jenkins or any other such tools. In fact, if you attend DevOps OpenHack of Microsoft, you will be amazed as the instructors and proctors will ask you to use either Azure DevOps or Jenkins based on your choice. The next question is, what Microsoft Engineering teams use? The answer is predominantly Azure DevOps and GitHub as these are our inhouse tools.
+A common myth or misconception about using specific DevOps tools for specific platform. In one such incidents I found a product team of one of our GSI partners is using Azure DevOps (at that time Visual Studio Online) for their .Net development and Jenkins for Java/Open-Source development. I asked them the why not a single product? They told us they felt VS Online will be more fit to .Net development as it’s a MS product and cannot be as effective for Open-Source development and vice versa. It took me few days and few sessions to break this block of mind. Being a Microsoft employee if you ask me my favourite DevOps tool, I’ll say Azure DevOps plus GitHub. But we never stop you if you are using Jenkins or any other such tools. In fact, if you attend DevOps OpenHack of Microsoft, you will be amazed as the instructors and proctors will ask you to use either Azure DevOps or Jenkins based on your choice. The next question is, what Microsoft Engineering teams use? The answer is predominantly Azure DevOps and GitHub as these are our in-house tools.
 
 Here are some good resources, videos, and books for your referral:
 
 Books:
-Agile Project Management with Kanban (Developer Best Practices): Amazon.co.uk: Brechner, Eric: 9780735698956: Books
-Agile Project Management with Scrum (Developer Best Practices): Amazon.co.uk: Ken Schwaber: 8601405033147: Books
+[Agile Project Management with Kanban (Developer Best Practices): Amazon.co.uk: Brechner, Eric: 9780735698956: Books](https://www.amazon.co.uk/gp/product/0735698953/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
+
+[Agile Project Management with Scrum (Developer Best Practices): Amazon.co.uk: Ken Schwaber: 8601405033147: Books](https://www.amazon.co.uk/Agile-Project-Management-Microsoft-Professional/dp/073561993X/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1616703067&sr=1-3)
+
 Videos:
-Azure DevOps - Learn about EPIC, Feature, Test Cases, Scrum Board, User Stories, Bugs/Defects etc. - YouTube
-Agile Project Management with Kanban: Eric Brechner Presentation - YouTube
-Loving Azure Boards with GitHub repos - YouTube
+[Azure DevOps - Learn about EPIC, Feature, Test Cases, Scrum Board, User Stories, Bugs/Defects etc. - YouTube](https://www.youtube.com/watch?v=QF9dEECBuQg)
+
+[Agile Project Management with Kanban: Eric Brechner Presentation - YouTube](https://www.youtube.com/watch?v=CKWvmiY7f_g)
+
+[Loving Azure Boards with GitHub repos - YouTube](https://www.youtube.com/watch?v=EhIsHg_cN-s)
+
+Resources: 
+[Azure DevOps Lab](https://www.azuredevopslabs.com/)
+
+[GitHub Learning Lab](https://lab.github.com/)
+
+[Scrum LifeCycle Simplified](https://github.com/pranabpaul-tech/agile/wiki/Scrum-LifeCycle-Simplified)
